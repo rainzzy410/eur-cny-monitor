@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T04:41:00+08:00",
-  "mode": "snapshot",
+  "generated_at": "2027-01-01T06:19:20+08:00",
+  "mode": "live",
   "market": {
     "rate": 7.0598,
     "date": "2026-12-30",
@@ -11,127 +11,159 @@
     {
       "id": "BOC",
       "name": "中国银行",
-      "spot_buy": 700.49,
-      "spot_sell": 705.62,
-      "cash_buy": 700.49,
-      "cash_sell": 705.62,
-      "quoted_at": "2027-01-01 02:49:09",
+      "spot_buy": 700.16,
+      "cash_buy": 700.16,
+      "spot_sell": 705.29,
+      "cash_sell": 705.29,
+      "quoted_at": "2027-01-01 05:58:59",
       "source": "中国银行官网",
       "source_url": "https://www.boc.cn/sourcedb/whpj/"
     },
     {
       "id": "ICBC",
       "name": "工商银行",
-      "spot_buy": 699.86,
-      "spot_sell": 706.11,
-      "cash_buy": 699.86,
-      "cash_sell": 706.11,
-      "quoted_at": "2027-01-01 04:02:00",
-      "source": "外汇114汇总",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "spot_buy": 701.68,
+      "cash_buy": 701.68,
+      "spot_sell": 707.95,
+      "cash_sell": 707.95,
+      "quoted_at": "2027-01-01 06:09:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "CCB",
       "name": "建设银行",
-      "spot_buy": 700.74,
-      "spot_sell": 705.45,
-      "cash_buy": 700.74,
-      "cash_sell": 705.45,
-      "quoted_at": "2027-01-01 04:37:00",
-      "source": "外汇114汇总",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "spot_buy": 702.38,
+      "cash_buy": 702.38,
+      "spot_sell": 707.1,
+      "cash_sell": 707.1,
+      "quoted_at": "2027-01-01 06:09:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "ABC",
       "name": "农业银行",
-      "spot_buy": 700.43,
-      "spot_sell": 705.35,
-      "cash_buy": 700.43,
-      "cash_sell": null,
-      "quoted_at": "2027-01-01 04:39:00",
-      "source": "外汇114汇总",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "spot_buy": 702.13,
+      "cash_buy": 702.13,
+      "spot_sell": 707.063,
+      "cash_sell": 707.063,
+      "quoted_at": "2027-01-01 06:09:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "CMB",
       "name": "招商银行",
-      "spot_buy": 711.9,
-      "spot_sell": 717.62,
-      "cash_buy": 711.9,
-      "cash_sell": 717.62,
-      "quoted_at": "2027-01-01 04:40:00",
-      "source": "外汇114汇总·异常待核实",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "spot_buy": 701.876,
+      "cash_buy": 701.876,
+      "spot_sell": 707.514,
+      "cash_sell": 707.514,
+      "quoted_at": "2027-01-01 06:10:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "BOCOM",
       "name": "交通银行",
       "spot_buy": 702.39,
-      "spot_sell": 707.73,
       "cash_buy": 702.39,
+      "spot_sell": 707.73,
       "cash_sell": 707.73,
-      "quoted_at": "2026-12-31 22:55:00",
-      "source": "外汇114汇总",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "quoted_at": "2027-01-01 06:10:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "CEB",
       "name": "光大银行",
-      "spot_buy": 702.28,
-      "spot_sell": 707.92,
-      "cash_buy": null,
-      "cash_sell": null,
-      "quoted_at": "2026-12-31 23:30:00",
-      "source": "外汇114汇总",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "spot_buy": 702.2778,
+      "cash_buy": 702.2778,
+      "spot_sell": 707.9186,
+      "cash_sell": 707.9186,
+      "quoted_at": "2027-01-01 06:10:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "CITIC",
       "name": "中信银行",
-      "spot_buy": 699.94,
-      "spot_sell": 705.33,
+      "spot_buy": 701.7,
       "cash_buy": null,
+      "spot_sell": 707.6,
       "cash_sell": null,
-      "quoted_at": "2027-01-01 04:39:00",
-      "source": "外汇114汇总",
-      "source_url": "https://waihui114.cn/?currency=EUR"
+      "quoted_at": "2027-01-01 06:10:01",
+      "source": "ListenMarket 汇总",
+      "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "CIB",
       "name": "兴业银行",
-      "spot_buy": 703.88,
-      "spot_sell": 709.53,
-      "cash_buy": 681.63,
-      "cash_sell": 709.18,
-      "quoted_at": "2026-12-31 11:20:01",
-      "source": "ListenMarket汇总",
+      "spot_buy": 702.53,
+      "cash_buy": 680.33,
+      "spot_sell": 708.17,
+      "cash_sell": 707.82,
+      "quoted_at": "2027-01-01 06:10:01",
+      "source": "ListenMarket 汇总",
       "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     },
     {
       "id": "SPDB",
       "name": "浦发银行",
-      "spot_buy": 703.62,
-      "spot_sell": 709.14,
-      "cash_buy": 683.77,
-      "cash_sell": 709.14,
-      "quoted_at": "2026-12-31 11:20:01",
-      "source": "ListenMarket汇总",
+      "spot_buy": 702.08,
+      "cash_buy": 682.27,
+      "spot_sell": 707.59,
+      "cash_sell": 707.59,
+      "quoted_at": "2027-01-01 06:10:01",
+      "source": "ListenMarket 汇总",
       "source_url": "https://www.listenmarket.com/cn/quote/rmb/EUR"
     }
   ],
   "sources": [
     {
+      "name": "ListenMarket 汇总",
+      "ok": true
+    },
+    {
       "name": "中国银行官网",
-      "ok": true
-    },
-    {
-      "name": "外汇114汇总",
-      "ok": true
-    },
-    {
-      "name": "ListenMarket汇总",
       "ok": true
     }
   ],
-  "history": []
+  "history": [
+    {
+      "sampled_at": "2027-01-01T06:19:20+08:00",
+      "banks": {
+        "BOC": {
+          "spot_sell": 705.29
+        },
+        "ICBC": {
+          "spot_sell": 707.95
+        },
+        "CCB": {
+          "spot_sell": 707.1
+        },
+        "ABC": {
+          "spot_sell": 707.063
+        },
+        "CMB": {
+          "spot_sell": 707.514
+        },
+        "BOCOM": {
+          "spot_sell": 707.73
+        },
+        "CEB": {
+          "spot_sell": 707.9186
+        },
+        "CITIC": {
+          "spot_sell": 707.6
+        },
+        "CIB": {
+          "spot_sell": 708.17
+        },
+        "SPDB": {
+          "spot_sell": 707.59
+        }
+      }
+    }
+  ]
 }
