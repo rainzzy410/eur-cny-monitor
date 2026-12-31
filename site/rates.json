@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:19:20+08:00",
+  "generated_at": "2027-01-01T06:19:57+08:00",
   "mode": "live",
   "market": {
     "rate": 7.0598,
@@ -132,6 +132,41 @@
   "history": [
     {
       "sampled_at": "2027-01-01T06:19:20+08:00",
+      "banks": {
+        "BOC": {
+          "spot_sell": 705.29
+        },
+        "ICBC": {
+          "spot_sell": 707.95
+        },
+        "CCB": {
+          "spot_sell": 707.1
+        },
+        "ABC": {
+          "spot_sell": 707.063
+        },
+        "CMB": {
+          "spot_sell": 707.514
+        },
+        "BOCOM": {
+          "spot_sell": 707.73
+        },
+        "CEB": {
+          "spot_sell": 707.9186
+        },
+        "CITIC": {
+          "spot_sell": 707.6
+        },
+        "CIB": {
+          "spot_sell": 708.17
+        },
+        "SPDB": {
+          "spot_sell": 707.59
+        }
+      }
+    },
+    {
+      "sampled_at": "2027-01-01T06:19:57+08:00",
       "banks": {
         "BOC": {
           "spot_sell": 705.29
